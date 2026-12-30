@@ -34,6 +34,6 @@
 
 ## Contact
 
-- Email: learnline@learnline.in
+- Email: support@intelgrader.com
 - Phone: +91-9475539473
 - LinkedIn: [linkedin.com/company/intelgrader](https://linkedin.com/company/intelgrader)
